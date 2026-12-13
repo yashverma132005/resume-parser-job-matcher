@@ -1,0 +1,12 @@
+[project]
+name = "resumeparser"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=3.9.0",
+    "groq>=1.7.0",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+]
